@@ -442,6 +442,57 @@ export function Portfolio() {
           </div>
         </article>
 
+        <article data-reveal="1" className={s.feature}>
+          <div className={s.featureBody}>
+            <div className={s.featureTop}>
+              <div className={s.featureHead}>
+                <Image src="/assets/lifedeck-icon.png" alt="Lifedeck" width={60} height={60} className={`${s.featureLogo} ${s.kapiLogo}`} />
+                <div>
+                  <div className={s.featureName}>Lifedeck</div>
+                  <div className={s.featureTag}>{t.life_tag}</div>
+                </div>
+              </div>
+              <div className={s.featureBadges}>
+                <span className={s.liveBadge}>
+                  <span className={s.liveDot} />
+                  {t.life_status}
+                </span>
+                <span className={s.outlineBadge}>{t.life_stack}</span>
+              </div>
+              <p className={s.featureDesc}>{t.life_desc}</p>
+              <div className={s.featurePoints}>
+                {t.life_points.map((lp) => (
+                  <div key={lp} className={s.featurePoint}>
+                    <span className={s.diamondSmall} />
+                    {lp}
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className={s.featureLinks}>
+              <a href={LINKS.life} target="_blank" rel="noreferrer" className={s.featureCta}>
+                {t.visit} <span className={s.mono}>↗</span>
+              </a>
+              <a href={LINKS.lifeIos} target="_blank" rel="noreferrer" className={s.featureLink}>
+                {t.obra_ios}
+              </a>
+              <a href={LINKS.lifePlay} target="_blank" rel="noreferrer" className={s.featureLink}>
+                {t.obra_play}
+              </a>
+              <a href={LINKS.lifePrivacy} target="_blank" rel="noreferrer" className={s.featureLink}>
+                {t.privacy}
+              </a>
+            </div>
+          </div>
+          <div className={`${s.kapiShots} ${s.lifeShots}`}>
+            {t.life_shots.map((ls) => (
+              <div key={ls.src} className={s.phone}>
+                <Image src={ls.src} alt={ls.alt} width={480} height={1067} sizes="(max-width: 900px) 40vw, 240px" className={s.shotImg} />
+              </div>
+            ))}
+          </div>
+        </article>
+
         <div className={s.products}>
           {t.products.map((p) => (
             <a key={p.name} data-reveal="1" href={p.url} target="_blank" rel="noreferrer" className={s.product}>

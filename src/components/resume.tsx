@@ -131,18 +131,20 @@ export function Resume() {
             </li>
             <li>
               <strong>Obra Nova</strong> (obranova.com.br): SaaS for small and mid-sized construction companies with
-              paid plans, on the web, App Store and Google Play. Projects, finances and P&amp;L per project, plus an AI
+              paid plans, on the web, App Store and Google Play. Projects, finances, P&amp;L per project and NFS-e issuance, plus an AI
               assistant on WhatsApp with 40 tools that files daily site reports by voice; replies in 3.3 s (p50) and 6.4 s (p95)
               at under one US cent each, traced in Langfuse. Next.js, PostgreSQL, Vercel, Sentry, Flutter.
             </li>
             <li>
               <strong>Kapi</strong> (kapiapp.com.br): gamified workout app live on the App Store and Google Play. Guided workouts, XP,
-              streaks and weekly rankings, watch import through Health Connect and in-app subscriptions. Flutter, Next.js,
+              streaks, squads, achievements and weekly rankings, watch import through Health Connect and in-app subscriptions. Flutter, Next.js,
               PostgreSQL; first commit to store listing in under a week.
             </li>
             <li>
-              <strong>Lifedeck</strong> (lifedeck.com.br): task and event manager with WhatsApp reminders and task
-              creation by message.
+              <strong>Lifedeck</strong> (lifedeck.com.br): planner for tasks, lists, habits and Google Calendar, live on
+              the App Store and Google Play in 6 languages. AI assistant in the app and on WhatsApp whose model was picked by
+              evals: 39 of 39 cases at ~US$0.92 per 1,000 turns, against 35 of 39 and US$3.31. Booking pages with Meet links.
+              Next.js, Expo, PostgreSQL.
             </li>
             <li>
               <strong>task-funnel</strong> (open source): Claude Code plugin that turns one task into a reviewed draft

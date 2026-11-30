@@ -10,6 +10,9 @@ export const LINKS = {
   kapiIos: 'https://apps.apple.com/br/app/kapi-treino-que-vira-jogo/id6830934198',
   kapiPrivacy: 'https://kapiapp.com.br/privacy',
   life: 'https://www.lifedeck.com.br',
+  lifeIos: 'https://apps.apple.com/br/app/lifedeck-rotina-e-tarefas/id6838782178',
+  lifePlay: 'https://play.google.com/store/apps/details?id=com.lifedeck.app',
+  lifePrivacy: 'https://www.lifedeck.com.br/privacy',
   cash: 'https://github.com/gabrielbsandim/cashdeck',
   kit: 'https://github.com/gabrielbsandim/task-funnel',
   linkedin: 'https://www.linkedin.com/in/gabriel-bastos-sandim/',
@@ -48,6 +51,7 @@ export type Copy = {
   sec_studio: string; studio_title: string; studio_desc: string; company_facts: CompanyFact[];
   obra_tag: string; obra_desc: string; obra_points: string[]; obra_status: string; obra_app: string; obra_ios: string; obra_play: string; obra_case: string;
   kapi_tag: string; kapi_desc: string; kapi_points: string[]; kapi_status: string; kapi_stack: string; kapi_shots: Shot[];
+  life_tag: string; life_desc: string; life_points: string[]; life_status: string; life_stack: string; life_shots: Shot[];
   visit: string; privacy: string; products: Product[];
   sec_exp: string; exp_title: string; jobs: Job[];
   sec_about: string; about_title: string; about_p1: string; about_p2: string; facts: Fact[];
@@ -92,20 +96,28 @@ export const COPY: Record<Lang, Copy> = {
     studio_desc: 'GBS Tecnologia da Informação is the independent company I founded to take products from idea to production and keep them running: design, code, infrastructure, pricing and support. It owns Obra Nova, Kapi and Lifedeck, and publishes open-source tools. It is also where I learn the most: every product is a lab for new stacks, models and tools, tested with real users.',
     company_facts: [{ k: 'Legal name', v: 'GBS Tecnologia da Informação Ltda' }, { k: 'CNPJ', v: '44.000.992/0001-22' }, { k: 'Based in', v: 'São Paulo, Brazil' }],
     obra_tag: 'Flagship · SaaS for construction',
-    obra_desc: 'Management platform for small and mid-sized construction companies. Projects, crews, documents and finances in one dashboard. It flags budget overruns early and puts an AI assistant on WhatsApp that files daily site reports by voice.',
-    obra_points: ['AI assistant on WhatsApp: 40 tools, replies in 6.4 s at p95', 'Planned vs. actual cost, per stage', 'Native app on iOS and Android'],
+    obra_desc: 'Management platform for small and mid-sized construction companies. Projects, crews, documents and finances in one dashboard. It flags budget overruns early, issues service invoices (NFS-e) and puts an AI assistant on WhatsApp that files daily site reports by voice.',
+    obra_points: ['AI assistant on WhatsApp: 40 tools, replies in 6.4 s at p95', 'Planned vs. actual cost, per stage', 'NFS-e issued with the company’s own certificate', 'Native app on iOS and Android'],
     obra_status: 'Live, paying plans', obra_app: 'App Store · Google Play', obra_ios: 'App Store', obra_play: 'Google Play', obra_case: 'Case study', visit: 'Visit site', privacy: 'Privacy policy',
     kapi_tag: 'New · Gamified fitness app',
-    kapi_desc: 'A workout app that plays like a game. Guided 7 to 25 minute sessions with no equipment, XP for every minute, a daily mission and a streak that respects your rest days. Weekly rankings among the people you follow, in Brazil and in your city, and workouts from your watch count too.',
-    kapi_points: ['Guided workouts, 7 to 25 minutes', 'XP, daily missions and streaks', 'From first commit to Google Play in under a week'],
+    kapi_desc: 'A workout app that plays like a game. Guided 7 to 25 minute sessions with no equipment, XP for every minute, a daily mission and a weekly goal that keeps your streak alive on rest days. Squads of up to 10 friends, achievements, weekly rankings, and workouts from Apple Health and Health Connect count too.',
+    kapi_points: ['Guided workouts, 7 to 25 minutes', 'XP, squads, achievements and weekly streaks', 'From first commit to Google Play in under a week'],
     kapi_status: 'Live on App Store and Google Play', kapi_stack: 'Flutter · Next.js · Postgres',
     kapi_shots: [
       { src: '/assets/kapi-rankings-en.webp', alt: 'Kapi: weekly rankings among the people you follow' },
       { src: '/assets/kapi-today-en.webp', alt: 'Kapi: today, with the daily ring and XP' },
       { src: '/assets/kapi-player-en.webp', alt: 'Kapi: guided workout, timer and how-to tip' },
     ],
+    life_tag: 'New · Planner with an AI assistant',
+    life_desc: 'A calm planner for your day: tasks, lists, habits with streaks and Google Calendar in one place. An AI assistant creates and checks things off by chat or on WhatsApp, by text or voice, and a booking page lets clients pick a free slot and get a Meet link.',
+    life_points: ['Assistant model picked by evals: 39 of 39 cases at ~US$0.92 per 1,000 turns, against 35 of 39 and US$3.31', 'Booking page synced with Google Calendar', 'Web, iOS and Android in 6 languages'],
+    life_status: 'Live on App Store and Google Play', life_stack: 'Next.js · Expo · Postgres',
+    life_shots: [
+      { src: '/assets/lifedeck-lists-en.webp', alt: 'Lifedeck: lists that live beyond today' },
+      { src: '/assets/lifedeck-today-en.webp', alt: 'Lifedeck: today, with progress and recurring tasks' },
+      { src: '/assets/lifedeck-assistant-en.webp', alt: 'Lifedeck: the assistant summing up the day' },
+    ],
     products: [
-      { icon: '/assets/lifedeck-icon.png', name: 'Lifedeck', tag: 'Productivity · WhatsApp', badge: 'Live', url: LINKS.life, cta: 'lifedeck.com.br', desc: 'Your whole life, calmly in hand. Tasks and events with reminders on WhatsApp, and you can add new ones just by sending a message.', stack: 'WhatsApp integration' },
       { icon: '/assets/cashdeck-icon.png', name: 'Cashdeck', tag: 'Open source · Finance + AI', badge: 'MIT', url: LINKS.cash, cta: 'GitHub', desc: 'Self-hosted household finance for Brazil, personal and small company: Open Finance sync, bill capture, a safe payment ladder and an AI chat with tools over your data.', stack: 'TypeScript · Next.js · Postgres · Flutter' },
       { icon: '/assets/task-funnel-icon.svg', name: 'task-funnel', tag: 'Open source · AI dev tools', badge: 'MIT', url: LINKS.kit, cta: 'GitHub', desc: 'A Claude Code plugin: give it one task, get back a reviewed draft pull request: isolated worktree, your real lint and test gates, adversarial reviewers, board card moved.', stack: 'Claude Code · Agents · Python' },
     ],
@@ -180,20 +192,28 @@ export const COPY: Record<Lang, Copy> = {
     studio_desc: 'A GBS Tecnologia da Informação é a empresa independente que fundei para levar produtos da ideia à produção e mantê-los rodando: design, código, infraestrutura, preço e suporte. É dona do Obra Nova, do Kapi e do Lifedeck, e publica ferramentas open source. Também é onde mais aprendo: cada produto é um laboratório para stacks, modelos e ferramentas novas, testados com usuários reais.',
     company_facts: [{ k: 'Razão social', v: 'GBS Tecnologia da Informação Ltda' }, { k: 'CNPJ', v: '44.000.992/0001-22' }, { k: 'Sede', v: 'São Paulo, Brasil' }],
     obra_tag: 'Carro-chefe · SaaS para construtoras',
-    obra_desc: 'Plataforma de gestão para construtoras de pequeno e médio porte. Obras, equipes, documentos e financeiro num painel só. Antecipa estouros de orçamento e coloca um assistente com IA no WhatsApp que preenche o diário de obra por voz.',
-    obra_points: ['Assistente com IA no WhatsApp: 40 tools, responde em 6,4 s no p95', 'Planejado vs. realizado por etapa', 'App nativo no iOS e no Android'],
+    obra_desc: 'Plataforma de gestão para construtoras de pequeno e médio porte. Obras, equipes, documentos e financeiro num painel só. Antecipa estouros de orçamento, emite NFS-e e coloca um assistente com IA no WhatsApp que preenche o diário de obra por voz.',
+    obra_points: ['Assistente com IA no WhatsApp: 40 tools, responde em 6,4 s no p95', 'Planejado vs. realizado por etapa', 'NFS-e emitida com o certificado da própria empresa', 'App nativo no iOS e no Android'],
     obra_status: 'No ar, com planos pagos', obra_app: 'App Store · Google Play', obra_ios: 'App Store', obra_play: 'Google Play', obra_case: 'Estudo de caso', visit: 'Visitar site', privacy: 'Política de privacidade',
     kapi_tag: 'Novo · App de treino gamificado',
-    kapi_desc: 'Um app de treino que funciona como jogo. Sessões guiadas de 7 a 25 minutos, sem equipamento, XP a cada minuto, uma missão por dia e uma sequência que respeita seus dias de descanso. Rankings semanais entre quem você segue, no Brasil e na sua cidade, e treino do relógio também conta.',
-    kapi_points: ['Treinos guiados de 7 a 25 minutos', 'XP, missões diárias e sequência', 'Do primeiro commit ao Google Play em menos de uma semana'],
+    kapi_desc: 'Um app de treino que funciona como jogo. Sessões guiadas de 7 a 25 minutos, sem equipamento, XP a cada minuto, uma missão por dia e uma meta semanal que mantém a sequência nos dias de descanso. Squads de até 10 amigos, conquistas, rankings semanais, e treino do Apple Saúde e do Health Connect também conta.',
+    kapi_points: ['Treinos guiados de 7 a 25 minutos', 'XP, squads, conquistas e sequência semanal', 'Do primeiro commit ao Google Play em menos de uma semana'],
     kapi_status: 'No ar na App Store e no Google Play', kapi_stack: 'Flutter · Next.js · Postgres',
     kapi_shots: [
       { src: '/assets/kapi-rankings-pt.webp', alt: 'Kapi: ranking da semana entre quem você segue' },
       { src: '/assets/kapi-today-pt.webp', alt: 'Kapi: hoje, com o anel do dia e o XP' },
       { src: '/assets/kapi-player-pt.webp', alt: 'Kapi: treino guiado, cronômetro e dica de execução' },
     ],
+    life_tag: 'Novo · Agenda com assistente de IA',
+    life_desc: 'Uma agenda calma para o seu dia: tarefas, listas, hábitos com sequência e Google Agenda num lugar só. Um assistente com IA cria e conclui itens pelo chat ou pelo WhatsApp, por texto ou voz, e uma página de agendamento deixa clientes escolherem um horário livre e receberem o link do Meet.',
+    life_points: ['Modelo do assistente escolhido por evals: 39 de 39 casos a ~US$ 0,92 por mil turnos, contra 35 de 39 e US$ 3,31', 'Página de agendamento sincronizada com o Google Agenda', 'Web, iOS e Android em 6 idiomas'],
+    life_status: 'No ar na App Store e no Google Play', life_stack: 'Next.js · Expo · Postgres',
+    life_shots: [
+      { src: '/assets/lifedeck-lists-pt.webp', alt: 'Lifedeck: listas que vão além do dia' },
+      { src: '/assets/lifedeck-today-pt.webp', alt: 'Lifedeck: hoje, com progresso e tarefas recorrentes' },
+      { src: '/assets/lifedeck-assistant-pt.webp', alt: 'Lifedeck: o assistente resumindo o dia' },
+    ],
     products: [
-      { icon: '/assets/lifedeck-icon.png', name: 'Lifedeck', tag: 'Produtividade · WhatsApp', badge: 'No ar', url: LINKS.life, cta: 'lifedeck.com.br', desc: 'Sua vida inteira, com calma, na mão. Tarefas e eventos com lembretes no WhatsApp, e dá para adicionar novos só mandando uma mensagem.', stack: 'Integração com WhatsApp' },
       { icon: '/assets/cashdeck-icon.png', name: 'Cashdeck', tag: 'Open source · Finanças + IA', badge: 'MIT', url: LINKS.cash, cta: 'GitHub', desc: 'Finanças domésticas self-hosted para o Brasil, PF e PJ: Open Finance, captura de boletos, pagamentos com camadas de segurança e um chat com IA e ferramentas sobre seus dados.', stack: 'TypeScript · Next.js · Postgres · Flutter' },
       { icon: '/assets/task-funnel-icon.svg', name: 'task-funnel', tag: 'Open source · Dev tools com IA', badge: 'MIT', url: LINKS.kit, cta: 'GitHub', desc: 'Um plugin para o Claude Code: você entrega uma tarefa e recebe um pull request revisado: worktree isolada, seus gates reais de lint e testes, revisores adversariais e o card do board atualizado.', stack: 'Claude Code · Agentes · Python' },
     ],
