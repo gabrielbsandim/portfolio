@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: TITLE,
   description:
-    'Full stack engineer building LLM-powered products, AI agents, scalable interfaces and micro frontends. Also builds and runs Obra Nova, Kapi and Lifedeck.',
+    'Full stack engineer building LLM-powered products, AI agents, scalable interfaces and micro frontends. Also builds and runs Obra Nova, Kapi and Lifedeck. Open to full stack, AI and forward deployed engineer roles.',
   alternates: { canonical: '/' },
   openGraph: {
     title: TITLE,

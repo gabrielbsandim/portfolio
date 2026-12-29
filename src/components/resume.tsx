@@ -166,6 +166,8 @@ export function Resume() {
         <div className={s.facts}>
           <div className={s.fact}>
             <h2 className={s.h2Flush}>Education</h2>
+            <div><strong>Software Engineering in Applied AI</strong></div>
+            <div className={s.muted}>Postgraduate · Anhanguera · expected Nov 2027</div>
             <div><strong>Systems Analysis and Development</strong></div>
             <div className={s.muted}>Fatec Mogi das Cruzes · 2018 - 2021</div>
           </div>
