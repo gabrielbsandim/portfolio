@@ -15,7 +15,7 @@ The source repository powering [gbstec.dev.br](https://www.gbstec.dev.br), the p
 Rather than vague claims, the case studies document empirical benchmarks and engineering trade-offs:
 
 - **[Obra Nova WhatsApp Assistant](https://www.gbstec.dev.br/cases/obra-nova)** — Model selection and eval framework behind a construction management assistant, dissecting voice-note parsing latency and accuracy trade-offs.
-- **[task-funnel](https://www.gbstec.dev.br/cases/task-funnel)** — Ablation study of agentic coding workflows on critical financial codebase logic, showing an accuracy leap from 0.08 to 1.00 when enforcing risk lanes and refutation gates.
+- **[task-funnel](https://www.gbstec.dev.br/cases/task-funnel)**: what a Claude Code plugin adds over Claude alone, measured: every step of the process in 9 of 9 runs, for 2.6 times the price, and where it loses.
 
 ---
 

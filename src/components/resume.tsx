@@ -148,7 +148,7 @@ export function Resume() {
             </li>
             <li>
               <strong>task-funnel</strong> (open source): Claude Code plugin that turns one task into a reviewed draft
-              pull request, with isolated worktrees, the repo’s real CI gates and adversarial AI reviewers.
+              pull request, with isolated worktrees, real checks and a review whose findings are reproduced before any fix.
             </li>
             <li>
               <strong>Cashdeck</strong> (open source): self-hosted household finance with Open Finance sync, bill
